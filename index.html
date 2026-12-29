@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) — disabled on localhost -->
+  <script>
+    if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JJZCY9EJQ1';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-JJZCY9EJQ1');
+    }
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frieve - AudioSpecs — Audio Equipment Database</title>
+  <meta name="description" content="Audio equipment database for headphones, DACs, amps, speakers, and IEMs." />
+  <meta name="theme-color" content="#fafafa" />
+
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" href="/assets/images/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/images/icon-64x64.png" />
+  <link rel="icon" type="image/png" sizes="180x180" href="/assets/images/icon-180x180.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/icon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/icon-180x180.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Frieve - AudioSpecs — Audio Equipment Database" />
+  <meta property="og:description" content="Audio equipment database for headphones, DACs, amps, speakers, and IEMs." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AudioSpecs" />
+  <meta property="og:url" content="https://audiospecs.frieve.com/" />
+  <meta property="og:image" content="https://audiospecs.frieve.com/assets/images/icon.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Frieve - AudioSpecs — Audio Equipment Database" />
+  <meta name="twitter:description" content="Audio equipment database for headphones, DACs, amps, speakers, and IEMs." />
+  <meta name="twitter:image" content="https://audiospecs.frieve.com/assets/images/icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="app"></div>
+  <script>
+    // Restore path from GitHub Pages 404.html SPA redirect
+    (function () {
+      var sp = new URLSearchParams(window.location.search);
+      var p = sp.get('p');
+      if (p) {
+        sp.delete('p');
+        var remaining = sp.toString();
+        // p already contains original query string; append any leftover params
+        var hasQ = p.indexOf('?') >= 0;
+        var url = p + (remaining ? ((hasQ ? '&' : '?') + remaining) : '');
+        history.replaceState(null, '', url);
+      }
+    })();
+  </script>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

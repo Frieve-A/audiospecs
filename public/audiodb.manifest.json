@@ -1,0 +1,12 @@
+{
+  "version": "2026-12-29",
+  "db_file": "audiodb.web.sqlite",
+  "sha256": "7c505e6211863082c2ab83088610d6aa3747d5c122e54888b641121680f56dbf",
+  "size_bytes": 39141376,
+  "schema_version": 2,
+  "product_count": 2564,
+  "product_uid_count": 2564,
+  "brand_count": 513,
+  "fr_product_count": 521,
+  "fr_point_count": 359656
+}
